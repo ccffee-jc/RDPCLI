@@ -1,0 +1,9 @@
+/build/
+/.idea/
+/.vscode/
+*.user
+*.log
+*.swp
+*.tmp
+/build-real-qt-freerdp/
+/.tmp-build/
